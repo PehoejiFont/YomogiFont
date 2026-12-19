@@ -4,18 +4,22 @@ layers = (
 {
 components = (
 {
+alignment = -1;
 name = v;
 transform = "{1, 0, 0, 1, -6, 0}";
 },
 {
+alignment = -1;
 name = i;
 transform = "{1, 0, 0, 1, 289, 0}";
 },
 {
+alignment = -1;
 name = i;
 transform = "{1, 0, 0, 1, 468, 0}";
 },
 {
+alignment = -1;
 name = i;
 transform = "{1, 0, 0, 1, 643, 0}";
 }

@@ -2,6 +2,24 @@
 glyphname = t;
 layers = (
 {
+anchors = (
+{
+name = bottom;
+position = "{310, 27}";
+},
+{
+name = center;
+position = "{250, 238}";
+},
+{
+name = top;
+position = "{240, 679}";
+},
+{
+name = topright;
+position = "{480, 800}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

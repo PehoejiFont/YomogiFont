@@ -8,7 +8,7 @@ name = a;
 },
 {
 name = dotbelowcomb;
-transform = "{1, 0, 0, 1, -90, 10}";
+transform = "{1, 0, 0, 1, -121, 40}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

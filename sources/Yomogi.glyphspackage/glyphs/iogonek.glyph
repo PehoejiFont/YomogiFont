@@ -8,11 +8,11 @@ name = idotless;
 },
 {
 name = dotaccentcomb;
-transform = "{1, 0, 0, 1, -67, -150}";
+transform = "{1, 0, 0, 1, -70, -185}";
 },
 {
 name = ogonekcomb;
-transform = "{1, 0, 0, 1, -102, 42}";
+transform = "{1, 0, 0, 1, -98, 44}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

@@ -2,6 +2,16 @@
 glyphname = cedillacomb;
 layers = (
 {
+anchors = (
+{
+name = _bottom;
+position = "{275, 17}";
+},
+{
+name = bottom;
+position = "{308, -270}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

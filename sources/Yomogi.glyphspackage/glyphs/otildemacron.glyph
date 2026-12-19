@@ -8,11 +8,11 @@ name = o;
 },
 {
 name = tildecomb;
-transform = "{1, 0, 0, 1, -44, -188}";
+transform = "{1, 0, 0, 1, -50, -190}";
 },
 {
 name = macroncomb;
-transform = "{1, 0, 0, 1, -41, -107}";
+transform = "{1, 0, 0, 1, -51, -90}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

@@ -2,6 +2,20 @@
 glyphname = Z;
 layers = (
 {
+anchors = (
+{
+name = bottom;
+position = "{250, 0}";
+},
+{
+name = center;
+position = "{250, 360}";
+},
+{
+name = top;
+position = "{250, 730}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

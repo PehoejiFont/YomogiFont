@@ -5,11 +5,10 @@ layers = (
 components = (
 {
 name = L;
-transform = "{1, 0, 0, 1, 20, 0}";
 },
 {
 name = J;
-transform = "{1, 0, 0, 1, 480, 0}";
+transform = "{1, 0, 0, 1, 500, 0}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

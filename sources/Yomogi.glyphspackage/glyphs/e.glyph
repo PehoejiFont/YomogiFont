@@ -2,6 +2,20 @@
 glyphname = e;
 layers = (
 {
+anchors = (
+{
+name = bottom;
+position = "{250, 22}";
+},
+{
+name = ogonek;
+position = "{397, 59}";
+},
+{
+name = top;
+position = "{260, 465}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

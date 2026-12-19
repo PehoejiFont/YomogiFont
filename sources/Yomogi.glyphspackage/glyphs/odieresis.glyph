@@ -8,7 +8,7 @@ name = o;
 },
 {
 name = dieresiscomb;
-transform = "{1, 0, 0, 1, -62, -185}";
+transform = "{1, 0, 0, 1, -50, -177}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

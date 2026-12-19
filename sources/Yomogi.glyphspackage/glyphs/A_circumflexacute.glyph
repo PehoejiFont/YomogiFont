@@ -7,12 +7,14 @@ components = (
 name = A;
 },
 {
+anchor = top_viet;
 name = circumflexcomb.case;
-transform = "{1, 0, 0, 1, 0, 43}";
+transform = "{1, 0, 0, 1, -2, 90}";
 },
 {
+anchor = top_viet;
 name = acutecomb.case;
-transform = "{0.83333, 0, 0, 0.83333, 155, 327}";
+transform = "{0.83333, 0, 0, 0.83333, 162, 376}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

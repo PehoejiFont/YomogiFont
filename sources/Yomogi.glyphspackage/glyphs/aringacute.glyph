@@ -8,11 +8,11 @@ name = a;
 },
 {
 name = ringcomb;
-transform = "{1, 0, 0, 1, -108, -68}";
+transform = "{1, 0, 0, 1, -100, -84}";
 },
 {
 name = acutecomb;
-transform = "{0.90909, 0, 0, 0.90909, -32, 219}";
+transform = "{0.90909, 0, 0, 0.90909, -18, 188}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

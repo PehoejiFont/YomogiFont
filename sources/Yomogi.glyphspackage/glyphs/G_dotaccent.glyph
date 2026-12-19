@@ -8,7 +8,7 @@ name = G;
 },
 {
 name = dotaccentcomb.case;
-transform = "{1, 0, 0, 1, -28, 60}";
+transform = "{1, 0, 0, 1, -46, 79}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

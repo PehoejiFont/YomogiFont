@@ -2,6 +2,16 @@
 glyphname = dotbelowcomb;
 layers = (
 {
+anchors = (
+{
+name = _bottom;
+position = "{300, -20}";
+},
+{
+name = bottom;
+position = "{300, -174}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

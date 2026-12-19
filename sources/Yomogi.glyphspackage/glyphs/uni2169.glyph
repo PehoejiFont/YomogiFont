@@ -4,6 +4,7 @@ layers = (
 {
 components = (
 {
+alignment = -1;
 name = X;
 transform = "{1, 0, 0, 1, 246, 0}";
 }

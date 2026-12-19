@@ -8,11 +8,11 @@ name = a;
 },
 {
 name = dotbelowcomb;
-transform = "{1, 0, 0, 1, -87, 37}";
+transform = "{1, 0, 0, 1, -121, 40}";
 },
 {
 name = circumflexcomb;
-transform = "{1, 0, 0, 1, -100, -90}";
+transform = "{1, 0, 0, 1, -101, -107}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

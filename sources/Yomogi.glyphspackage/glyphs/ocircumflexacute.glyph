@@ -8,11 +8,11 @@ name = o;
 },
 {
 name = circumflexcomb;
-transform = "{1, 0, 0, 1, -43, -143}";
+transform = "{1, 0, 0, 1, -51, -140}";
 },
 {
 name = acutecomb;
-transform = "{0.83333, 0, 0, 0.83333, 169, 145}";
+transform = "{0.83333, 0, 0, 0.83333, 50, 199}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

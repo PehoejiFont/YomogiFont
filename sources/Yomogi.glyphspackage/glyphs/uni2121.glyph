@@ -123,20 +123,19 @@ associatedMasterId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 components = (
 {
 name = T;
-transform = "{1, 0, 0, 1, -20, 0}";
 },
 {
 name = E;
-transform = "{0.70698, 0, 0, 0.70698, 328, 7}";
+transform = "{0.70698, 0, 0, 0.70698, 500, 0}";
 },
 {
 name = L;
-transform = "{0.70698, 0, 0, 0.70698, 663, 5}";
+transform = "{0.70698, 0, 0, 0.70698, 853, 0}";
 }
 );
 layerId = "49BD0DE4-9C22-4411-BCD2-892F293D8C3C";
 name = "Dec 4 20, 14:58";
-width = 1000;
+width = 1207;
 }
 );
 unicode = 2121;

@@ -42,10 +42,9 @@ name = vendorID;
 value = STYK;
 }
 );
-date = "2026-10-17 12:07:35 +0000";
+date = "2026-12-19 16:28:12 +0000";
 designer = satsuyako;
 designerURL = "http://satsuyako.com/";
-disablesAutomaticAlignment = 1;
 disablesNiceNames = 1;
 familyName = Yomogi;
 featurePrefixes = (
@@ -223,5 +222,5 @@ manufacturer = satsuyako;
 manufacturerURL = "http://satsuyako.com/";
 unitsPerEm = 1000;
 versionMajor = 3;
-versionMinor = 208;
+versionMinor = 209;
 }

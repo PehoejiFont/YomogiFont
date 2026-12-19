@@ -2,6 +2,16 @@
 glyphname = breveinvertedcomb.case;
 layers = (
 {
+anchors = (
+{
+name = _top;
+position = "{241, 581}";
+},
+{
+name = top;
+position = "{251, 744}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

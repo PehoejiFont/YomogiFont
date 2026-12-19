@@ -2,22 +2,107 @@
 glyphname = Dzcaron;
 layers = (
 {
-components = (
+anchors = (
 {
-name = D;
-transform = "{1, 0, 0, 1, 40, 0}";
+name = bottom;
+position = "{290, 20}";
 },
 {
+name = center;
+position = "{165, 360}";
+},
+{
+name = top;
+position = "{290, 720}";
+}
+);
+components = (
+{
 name = z;
-transform = "{1, 0, 0, 1, 486, 0}";
+transform = "{1, 0, 0, 1, 490, 0}";
 },
 {
 name = caroncomb;
-transform = "{1, 0, 0, 1, 437, -137}";
+transform = "{1, 0, 0, 1, 439, -145}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
-width = 1000;
+paths = (
+{
+closed = 1;
+nodes = (
+"128 219 OFFCURVE",
+"132 337 OFFCURVE",
+"131 425 CURVE SMOOTH",
+"129 513 OFFCURVE",
+"126 594 OFFCURVE",
+"122 668 CURVE",
+"154 669 OFFCURVE",
+"189 667 OFFCURVE",
+"228 661 CURVE SMOOTH",
+"266 654 OFFCURVE",
+"299 645 OFFCURVE",
+"329 632 CURVE SMOOTH",
+"359 619 OFFCURVE",
+"387 597 OFFCURVE",
+"412 566 CURVE SMOOTH",
+"437 536 OFFCURVE",
+"455 496 OFFCURVE",
+"466 448 CURVE SMOOTH",
+"476 400 OFFCURVE",
+"471 343 OFFCURVE",
+"452 275 CURVE SMOOTH",
+"434 208 OFFCURVE",
+"395 156 OFFCURVE",
+"338 120 CURVE SMOOTH",
+"280 84 OFFCURVE",
+"207 68 OFFCURVE",
+"117 71 CURVE"
+);
+},
+{
+closed = 1;
+nodes = (
+"84 713 OFFCURVE",
+"74 694 OFFCURVE",
+"79 660 CURVE SMOOTH",
+"84 626 OFFCURVE",
+"87 546 OFFCURVE",
+"89 421 CURVE SMOOTH",
+"91 296 OFFCURVE",
+"89 203 OFFCURVE",
+"84 143 CURVE SMOOTH",
+"79 82 OFFCURVE",
+"78 48 OFFCURVE",
+"81 39 CURVE SMOOTH",
+"84 30 OFFCURVE",
+"93 25 OFFCURVE",
+"107 24 CURVE SMOOTH",
+"207 21 OFFCURVE",
+"291 39 OFFCURVE",
+"360 81 CURVE SMOOTH",
+"430 122 OFFCURVE",
+"474 183 OFFCURVE",
+"492 262 CURVE SMOOTH",
+"511 341 OFFCURVE",
+"515 409 OFFCURVE",
+"502 465 CURVE SMOOTH",
+"489 521 OFFCURVE",
+"469 565 OFFCURVE",
+"440 601 CURVE SMOOTH",
+"411 635 OFFCURVE",
+"380 660 OFFCURVE",
+"347 675 CURVE SMOOTH",
+"313 689 OFFCURVE",
+"276 700 OFFCURVE",
+"234 707 CURVE SMOOTH",
+"192 714 OFFCURVE",
+"150 716 OFFCURVE",
+"108 715 CURVE SMOOTH"
+);
+}
+);
+width = 1004;
 }
 );
 unicode = 01C5;

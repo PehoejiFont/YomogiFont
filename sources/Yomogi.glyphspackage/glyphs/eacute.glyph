@@ -8,7 +8,7 @@ name = e;
 },
 {
 name = acutecomb;
-transform = "{1, 0, 0, 1, 16, -59}";
+transform = "{1, 0, 0, 1, 20, -69}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

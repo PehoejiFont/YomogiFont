@@ -2,6 +2,20 @@
 glyphname = circumflexcomb;
 layers = (
 {
+anchors = (
+{
+name = _top;
+position = "{301, 612}";
+},
+{
+name = top;
+position = "{301, 784}";
+},
+{
+name = top_viet;
+position = "{351, 753}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

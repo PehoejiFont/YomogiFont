@@ -2,6 +2,20 @@
 glyphname = acutecomb;
 layers = (
 {
+anchors = (
+{
+name = _top;
+position = "{240, 534}";
+},
+{
+name = _top_viet;
+position = "{144, 579}";
+},
+{
+name = top;
+position = "{250, 708}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

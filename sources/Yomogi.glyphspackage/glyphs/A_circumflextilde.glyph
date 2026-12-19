@@ -8,11 +8,11 @@ name = A;
 },
 {
 name = circumflexcomb.case;
-transform = "{1, 0, 0, 1, -2, 62}";
+transform = "{1, 0, 0, 1, -2, 90}";
 },
 {
 name = tildecomb.case;
-transform = "{1, 0, 0, 1, -41, 162}";
+transform = "{1, 0, 0, 1, -50, 217}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

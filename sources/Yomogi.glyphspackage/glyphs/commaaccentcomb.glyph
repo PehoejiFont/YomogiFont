@@ -2,6 +2,16 @@
 glyphname = commaaccentcomb;
 layers = (
 {
+anchors = (
+{
+name = _bottom;
+position = "{301, -42}";
+},
+{
+name = bottom;
+position = "{301, -259}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

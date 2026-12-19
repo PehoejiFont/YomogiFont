@@ -8,11 +8,11 @@ name = O;
 },
 {
 name = dotaccentcomb.case;
-transform = "{1, 0, 0, 1, -48, 62}";
+transform = "{1, 0, 0, 1, -50, 69}";
 },
 {
 name = macroncomb.case;
-transform = "{1, 0, 0, 1, 1, 233}";
+transform = "{1, 0, 0, 1, -5, 259}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

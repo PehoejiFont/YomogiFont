@@ -5,11 +5,10 @@ layers = (
 components = (
 {
 name = N;
-transform = "{1, 0, 0, 1, 10, 0}";
 },
 {
 name = o;
-transform = "{1, 0, 0, 1, 436, 0}";
+transform = "{1, 0, 0, 1, 500, 0}";
 },
 {
 name = period;

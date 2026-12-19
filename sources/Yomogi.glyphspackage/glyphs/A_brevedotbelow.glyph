@@ -8,11 +8,11 @@ name = A;
 },
 {
 name = dotbelowcomb.case;
-transform = "{1, 0, 0, 1, -56, 75}";
+transform = "{1, 0, 0, 1, -50, 60}";
 },
 {
 name = brevecomb.case;
-transform = "{1, 0, 0, 1, 0, 153}";
+transform = "{1, 0, 0, 1, -2, 133}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

@@ -8,11 +8,12 @@ name = a;
 },
 {
 name = circumflexcomb;
-transform = "{1, 0, 0, 1, -98, -94}";
+transform = "{1, 0, 0, 1, -101, -107}";
 },
 {
+anchor = top_viet;
 name = gravecomb;
-transform = "{0.83333, 0, 0, 0.83333, 30, 174}";
+transform = "{0.83333, 0, 0, 0.83333, 36, 145}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

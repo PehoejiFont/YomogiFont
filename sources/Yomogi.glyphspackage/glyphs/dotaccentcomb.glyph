@@ -2,6 +2,16 @@
 glyphname = dotaccentcomb;
 layers = (
 {
+anchors = (
+{
+name = _top;
+position = "{300, 660}";
+},
+{
+name = top;
+position = "{300, 783}";
+}
+);
 hints = (
 {
 horizontal = 1;

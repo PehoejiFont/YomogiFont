@@ -2,6 +2,28 @@
 glyphname = o;
 layers = (
 {
+anchors = (
+{
+name = bottom;
+position = "{250, 20}";
+},
+{
+name = center;
+position = "{250, 238}";
+},
+{
+name = ogonek;
+position = "{270, 41}";
+},
+{
+name = top;
+position = "{250, 472}";
+},
+{
+name = topright;
+position = "{375, 410}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

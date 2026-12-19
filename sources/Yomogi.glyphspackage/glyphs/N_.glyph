@@ -2,6 +2,16 @@
 glyphname = N;
 layers = (
 {
+anchors = (
+{
+name = bottom;
+position = "{250, 20}";
+},
+{
+name = top;
+position = "{250, 700}";
+}
+);
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
 paths = (
 {

@@ -8,7 +8,7 @@ name = U;
 },
 {
 name = dieresiscomb.case;
-transform = "{1, 0, 0, 1, -27, 83}";
+transform = "{1, 0, 0, 1, -33, 57}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";

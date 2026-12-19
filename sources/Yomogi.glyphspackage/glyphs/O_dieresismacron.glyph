@@ -8,11 +8,11 @@ name = O;
 },
 {
 name = dieresiscomb.case;
-transform = "{1, 0, 0, 1, -38, 60}";
+transform = "{1, 0, 0, 1, -53, 77}";
 },
 {
 name = macroncomb.case;
-transform = "{1, 0, 0, 1, 10, 242}";
+transform = "{1, 0, 0, 1, -8, 284}";
 }
 );
 layerId = "5FC8A674-728C-4571-B0AF-A1C1BCF88B6F";
